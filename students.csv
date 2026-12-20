@@ -1,0 +1,83 @@
+Student_ID,Name,Department,CGPA,10th_Percent,12th_Percent,Backlogs,Skills,Certifications,Internship
+S001,Suhail Menon,MBA,6.07,86.7,82.5,2,"Git, JavaScript",Python Certification,No
+S002,Vivaan Nair,M.Sc CS,7.89,79.1,84.4,1,"C++, Git",Google Data Analytics,Yes
+S003,Sneha Thomas,BCA,5.75,96.2,66.2,0,"Python, SQL, Excel, HTML/CSS",Python Certification,No
+S004,Gokul Khan,B.Com,5.38,67.6,80.2,2,"Python, Data Analysis, Machine Learning, Java",SQL Certification,Yes
+S005,Irfan Menon,BCA,9.73,91.8,91.6,0,"Cloud, C++",Google Data Analytics,No
+S006,Ishaan Khan,M.Sc CS,8.05,78.0,61.8,0,"C++, Cloud, JavaScript, Java",SQL Certification,Yes
+S007,Hamza Khan,BCA,6.93,57.8,93.8,0,"C++, Python",No Certification,No
+S008,Rohan Varma,MBA,,79.1,62.6,0,"Excel, Cloud, Data Analysis, SQL, JavaScript",Java Certification,No
+S009,Diya Sharma,MCA,9.13,61.6,57.7,1,"Machine Learning, Data Analysis, Java",Java Certification,Yes
+S010,Meera Das,M.Sc CS,8.6,88.0,66.3,0,,AWS Cloud Practitioner,No
+S011,Aarav Joseph,BCA,9.04,76.8,59.5,0,"Machine Learning, SQL, Git, Java",AWS Cloud Practitioner,Yes
+S012,Aisha Khan,MCA,6.16,79.4,53.8,1,"Python, Java, HTML/CSS, JavaScript, C++",Python Certification,Yes
+S013,Arjun Varma,MBA,9.46,87.5,83.1,1,"Machine Learning, SQL, JavaScript, Git, Excel",Google Data Analytics,No
+S014,Sneha Ali,MCA,7.82,64.9,60.6,0,"Java, C++, Cloud, Git, HTML/CSS",No Certification,Yes
+S015,Karthik Menon,M.Sc CS,6.14,83.8,60.3,0,"HTML/CSS, Java",Java Certification,No
+S016,Karthik Rao,BCA,7.03,75.1,85.0,1,"Excel, C++, Java, Communication, Git",No Certification,Yes
+S017,Vivaan Das,M.Sc CS,7.15,73.1,63.4,0,"Java, C++, Cloud, Communication",Python Certification,No
+S018,Anjali Shetty,M.Sc CS,9.01,96.7,94.5,1,"Python, Cloud",AWS Cloud Practitioner,No
+S019,Kavya Reddy,B.Com,5.01,71.8,94.5,1,"Excel, Python, SQL",SQL Certification,No
+S020,Irfan Joseph,M.Sc CS,8.53,57.6,65.1,0,"SQL, C++, JavaScript, Cloud, Python",Google Data Analytics,Yes
+S021,Vivaan Iyer,M.Sc CS,5.33,92.1,69.4,2,"SQL, Java",Java Certification,Yes
+S022,Fatima Thomas,B.Com,8.16,79.3,65.2,0,"Communication, Java",,No
+S023,Karthik Pillai,MCA,5.04,81.7,77.0,0,"SQL, Cloud, JavaScript, Data Analysis, HTML/CSS",Java Certification,Yes
+S024,Isha Pillai,BCA,6.37,73.8,76.1,0,"HTML/CSS, Java, C++",No Certification,Yes
+S025,Hamza Shetty,MCA,9.27,86.9,57.5,0,"Cloud, Java, SQL, JavaScript",AWS Cloud Practitioner,No
+S026,Rohan Varma,MCA,8.04,90.7,52.1,0,"Machine Learning, Data Analysis, JavaScript, Python",AWS Cloud Practitioner,No
+S027,Ishaan Joseph,MCA,9.54,84.7,57.2,0,"Machine Learning, Excel, Git, Python, Java",SQL Certification,Yes
+S028,Priya Kumar,MCA,9.31,64.0,62.0,0,"JavaScript, HTML/CSS",,No
+S029,Aisha Joseph,B.Com,5.12,86.7,65.9,2,"C++, SQL, Cloud",No Certification,Yes
+S030,Rahul Kumar,B.Com,6.07,90.1,72.1,0,"Excel, Python",AWS Cloud Practitioner,Yes
+S031,Aarav Varma,MCA,9.64,67.0,80.8,0,"Excel, HTML/CSS, JavaScript",Java Certification,No
+S032,Aarav Menon,MCA,7.86,69.9,87.7,0,"SQL, Communication, JavaScript, Python",Java Certification,Yes
+S033,Meera Ali,MCA,7.5,89.7,83.0,2,"JavaScript, Python, Excel",No Certification,Yes
+S034,Diya Das,M.Sc CS,6.51,91.5,84.5,0,"Cloud, HTML/CSS",SQL Certification,No
+S035,Ananya Das,B.Com,8.25,93.8,79.5,0,"Machine Learning, SQL, C++, Excel",Java Certification,Yes
+S036,Nikhil Pillai,BCA,7.23,74.0,60.3,0,"Excel, Communication, Cloud",No Certification,Yes
+S037,Hamza Menon,MCA,8.93,87.3,,0,"Machine Learning, Cloud, Communication, HTML/CSS",AWS Cloud Practitioner,Yes
+S038,Aarav Nair,B.Com,6.99,82.1,59.3,1,"Data Analysis, Communication, Java",Google Data Analytics,No
+S039,Karthik Kumar,MBA,5.84,96.2,74.9,0,"Java, Excel",AWS Cloud Practitioner,Yes
+S040,Sneha Kumar,M.Sc CS,8.91,93.4,70.5,2,"Cloud, Machine Learning, Git, HTML/CSS, Data Analysis",Google Data Analytics,Yes
+S041,Safa Shetty,MBA,6.32,58.3,63.7,0,"Data Analysis, JavaScript, C++, Cloud, Git",SQL Certification,Yes
+S042,Arjun Kumar,MCA,6.99,69.2,72.4,0,"Excel, SQL, C++",Google Data Analytics,No
+S043,Hari Rao,B.Com,5.03,70.1,86.2,2,"Communication, Excel",Google Data Analytics,Yes
+S044,Kavya Sharma,BCA,8.21,89.3,84.8,1,"Excel, Data Analysis, Python, Git",AWS Cloud Practitioner,Yes
+S045,Lakshmi Das,B.Com,5.65,74.9,52.4,0,"Java, Cloud",AWS Cloud Practitioner,No
+S046,Ananya Khan,MCA,8.6,57.2,95.7,0,"JavaScript, Excel, Git, Java, Data Analysis",Python Certification,Yes
+S047,Nihal Nair,MBA,6.15,75.4,55.5,2,,Google Data Analytics,No
+S048,Nihal Khan,MBA,9.63,59.6,51.2,0,"Communication, Git, Java",No Certification,No
+S049,Meera Joseph,MCA,8.35,68.0,82.8,1,"Java, Communication, C++",Java Certification,Yes
+S050,Diya Iyer,MCA,9.08,90.4,55.1,3,"Cloud, HTML/CSS, Java, Machine Learning, Git",No Certification,No
+S051,Irfan Kumar,B.Com,7.09,86.4,62.9,2,"SQL, Machine Learning, JavaScript, Cloud, Data Analysis",Python Certification,No
+S052,Hari Reddy,B.Com,6.61,76.3,65.6,0,"Data Analysis, Communication, Cloud",,No
+S053,Ananya Pillai,MCA,6.16,72.5,76.6,0,"Machine Learning, Python, Git, C++",Google Data Analytics,No
+S054,Sneha Rao,MBA,6.94,65.5,81.9,0,"Java, JavaScript",Java Certification,No
+S055,Priya Joseph,BCA,6.11,86.0,65.1,1,"HTML/CSS, Data Analysis, JavaScript, Communication",No Certification,Yes
+S056,Rohan Sharma,MBA,6.42,70.5,64.5,1,"JavaScript, Communication, Machine Learning, Git, Java",AWS Cloud Practitioner,No
+S057,Vivaan Nair,MCA,7.76,75.2,71.1,0,,Python Certification,No
+S058,Gokul Reddy,B.Com,,82.1,52.6,0,"Java, Excel",Java Certification,No
+S059,Aditya Sharma,M.Sc CS,7.86,81.6,87.2,0,"Machine Learning, Excel",Google Data Analytics,No
+S060,Gokul Thomas,MBA,8.0,66.4,53.9,0,"JavaScript, Communication, Cloud, Python, Java",Java Certification,Yes
+S061,Ishaan Nair,MBA,,67.2,91.3,0,"Data Analysis, Communication, Git, JavaScript, Python",AWS Cloud Practitioner,No
+S062,Anjali Rao,MBA,8.11,94.1,89.7,0,"Excel, Java, Machine Learning",AWS Cloud Practitioner,No
+S063,Aisha Joseph,B.Com,9.52,76.5,73.7,0,"Data Analysis, Java, Git, JavaScript",Python Certification,No
+S064,Safa Khan,BCA,7.77,87.8,58.4,0,"Python, Java, C++, Git",Google Data Analytics,No
+S065,Ishaan Thomas,B.Com,6.6,83.8,91.2,0,"Cloud, Data Analysis, Java, Git, HTML/CSS",No Certification,No
+S066,Nikhil Varma,BCA,6.55,96.7,69.4,0,"Machine Learning, Python, Data Analysis, Java, HTML/CSS",Python Certification,No
+S067,Priya Nair,B.Com,8.0,87.7,59.8,0,"Machine Learning, HTML/CSS, Communication",SQL Certification,No
+S068,Hari Joseph,BCA,7.64,78.7,54.5,3,"Java, Python, Communication, C++, SQL",Python Certification,No
+S069,Sai Varma,BCA,6.99,75.7,72.7,0,"Data Analysis, JavaScript, Machine Learning",AWS Cloud Practitioner,No
+S070,Rohan Ali,BCA,9.48,76.8,89.4,0,"Java, JavaScript, Excel",SQL Certification,No
+S071,Gokul Kumar,B.Com,9.48,92.4,97.1,0,"Machine Learning, Data Analysis, HTML/CSS, Communication, Excel",Google Data Analytics,Yes
+S072,Gokul Rao,MBA,7.38,56.6,,0,"Python, HTML/CSS, Data Analysis, Excel, Machine Learning",Python Certification,No
+S073,Sai Iyer,B.Com,,66.4,79.9,0,"Python, SQL, Excel, Cloud, Java",,No
+S074,Gokul Varma,M.Sc CS,5.33,82.1,94.2,3,"HTML/CSS, Cloud, Data Analysis, Machine Learning, Python",No Certification,Yes
+S075,Priya Menon,BCA,9.34,57.0,88.2,0,"Data Analysis, SQL",SQL Certification,No
+S076,Arjun Sharma,MCA,7.93,71.4,82.8,0,"Communication, Cloud, SQL, Git, Machine Learning",Java Certification,Yes
+S077,Karthik Reddy,BCA,8.25,61.8,71.2,0,"Data Analysis, JavaScript, Python, Git",Java Certification,No
+S078,Suhail Das,B.Com,5.51,71.4,,0,"Data Analysis, JavaScript, C++, Excel",No Certification,No
+S079,Aarav Shetty,BCA,8.72,64.9,88.5,0,"JavaScript, Python, Communication, Cloud, Data Analysis",AWS Cloud Practitioner,No
+S080,Hamza Rao,BCA,8.79,56.4,67.5,0,"Cloud, Java, Python",SQL Certification,No
+S064,Safa Khan,BCA,7.77,87.8,58.4,0,"Python, Java, C++, Git",Google Data Analytics,No
+S028,Priya Kumar,MCA,9.31,64.0,62.0,0,"JavaScript, HTML/CSS",,No
